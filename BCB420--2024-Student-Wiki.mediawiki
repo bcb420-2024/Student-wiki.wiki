@@ -19,6 +19,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kevin Zhu
 | https://github.com/bcb420-2024/Kevin_Zhu/wiki
 | https://github.com/bcb420-2024/Kevin_Zhu
+|-
+| Yunyi Cheng
+| https://github.com/bcb420-2024/Yunyi_Cheng/wiki
+| https://github.com/bcb420-2024/Yunyi_Cheng
 |}
 
 
