@@ -39,6 +39,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Ahmed Moselhi
 | https://github.com/bcb420-2024/Ahmed_Moselhi/wiki
 | https://github.com/bcb420-2024/Ahmed_Moselhi
+|-
+| Isaiah Hazelwood
+| https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki
+| https://github.com/bcb420-2024/Isaiah_Hazelwood
+|-
 |}
 
 
