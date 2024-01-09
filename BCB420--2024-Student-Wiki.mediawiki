@@ -27,6 +27,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Ashenafee Mandefro
 | https://github.com/bcb420-2024/Ashenafee_Mandefro/wiki
 | https://github.com/bcb420-2024/Ashenafee_Mandefro
+|-
+| Li Quan Soh
+| https://github.com/bcb420-2024/Li_Soh/wiki
+| https://github.com/bcb420-2024/Li_Soh
 |}
 
 
