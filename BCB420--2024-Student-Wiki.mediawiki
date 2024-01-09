@@ -31,6 +31,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Li Quan Soh
 | https://github.com/bcb420-2024/Li_Soh/wiki
 | https://github.com/bcb420-2024/Li_Soh
+|-
+| Michelle Lin
+| https://github.com/bcb420-2024/Michelle_Lin/wiki
+| https://github.com/bcb420-2024/Michelle_Lin
 |}
 
 
