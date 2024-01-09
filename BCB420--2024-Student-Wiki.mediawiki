@@ -23,6 +23,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yunyi Cheng
 | https://github.com/bcb420-2024/Yunyi_Cheng/wiki
 | https://github.com/bcb420-2024/Yunyi_Cheng
+|-
+| Ashenafee Mandefro
+| https://github.com/bcb420-2024/Ashenafee_Mandefro/wiki
+| https://github.com/bcb420-2024/Ashenafee_Mandefro
 |}
 
 
