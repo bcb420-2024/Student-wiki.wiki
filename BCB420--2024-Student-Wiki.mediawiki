@@ -35,6 +35,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Michelle Lin
 | https://github.com/bcb420-2024/Michelle_Lin/wiki
 | https://github.com/bcb420-2024/Michelle_Lin
+|-
+| Ahmed Moselhi
+| https://github.com/bcb420-2024/Ahmed_Moselhi/wiki
+| https://github.com/bcb420-2024/Ahmed_Moselhi
 |}
 
 
