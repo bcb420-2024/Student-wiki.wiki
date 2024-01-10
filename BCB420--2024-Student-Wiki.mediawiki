@@ -80,6 +80,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Aiden_Hiller/wiki/
 | https://github.com/bcb420-2024/Aiden_Hiller
 |-
+| Krutika Joshi
+| https://github.com/bcb420-2024/Krutika_Joshi/wiki
+| https://github.com/bcb420-2024/Krutika_Joshi
+|-
 |}
 
 
