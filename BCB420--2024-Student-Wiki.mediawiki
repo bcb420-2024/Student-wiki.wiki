@@ -60,6 +60,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Mikael_Gouwtama/wiki
 | https://github.com/bcb420-2024/Mikael_Gouwtama
 |-
+| Isabel Li
+| https://github.com/bcb420-2024/Isabel_Li/wiki
+| https://github.com/bcb420-2024/Isabel_Li
+|-
 |}
 
 
