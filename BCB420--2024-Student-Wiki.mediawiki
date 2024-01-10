@@ -72,6 +72,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Jiahao_Gu/wiki
 | https://github.com/bcb420-2024/Jiahao_Gu
 |-
+| Dien Nguyen
+| https://github.com/bcb420-2024/Dien_Nguyen/wiki
+| https://github.com/bcb420-2024/Dien_Nguyen
+|-
 |}
 
 
