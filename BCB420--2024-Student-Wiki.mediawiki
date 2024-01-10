@@ -76,6 +76,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Dien_Nguyen/wiki
 | https://github.com/bcb420-2024/Dien_Nguyen
 |-
+| Aiden Hiller
+| https://github.com/bcb420-2024/Aiden_Hiller/wiki/
+| https://github.com/bcb420-2024/Aiden_Hiller
+|-
 |}
 
 
