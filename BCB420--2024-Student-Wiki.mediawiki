@@ -64,10 +64,13 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Isabel_Li/wiki
 | https://github.com/bcb420-2024/Isabel_Li
 |-
-|-
 | Tiana Lee
 | https://github.com/bcb420-2024/Tiana_Lee/wiki
 | https://github.com/bcb420-2024/Tiana_Lee
+|-
+| Jiahao GUu
+| https://github.com/bcb420-2024/Jiahao_Gu/wiki
+| https://github.com/bcb420-2024/Jiahao_Gu
 |-
 |}
 
