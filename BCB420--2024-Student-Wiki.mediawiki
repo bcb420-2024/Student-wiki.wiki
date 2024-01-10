@@ -68,7 +68,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Tiana_Lee/wiki
 | https://github.com/bcb420-2024/Tiana_Lee
 |-
-| Jiahao GUu
+| Jiahao Gu
 | https://github.com/bcb420-2024/Jiahao_Gu/wiki
 | https://github.com/bcb420-2024/Jiahao_Gu
 |-
