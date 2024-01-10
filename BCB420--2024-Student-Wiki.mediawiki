@@ -65,7 +65,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Isabel_Li
 |-
 |-
-| Iiana Lee
+| Tiana Lee
 | https://github.com/bcb420-2024/Tiana_Lee/wiki
 | https://github.com/bcb420-2024/Tiana_Lee
 |-
