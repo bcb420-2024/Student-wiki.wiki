@@ -88,6 +88,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Harrison_Deng/wiki
 | https://github.com/bcb420-2024/Harrison_Deng
 |-
+| Gavin Pu
+| https://github.com/bcb420-2024/Gavin_Pu/wiki
+| https://github.com/bcb420-2024/Gavin_Pu
 |}
 
 
