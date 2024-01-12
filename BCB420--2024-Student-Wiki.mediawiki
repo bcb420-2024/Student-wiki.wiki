@@ -111,6 +111,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Nayeon Hyun
 | https://github.com/bcb420-2024/Nayeon_Hyun/wiki
 | https://github.com/bcb420-2024/Nayeon_Hyun
+|-
+| Vishali Umaiyalan
+| https://github.com/bcb420-2024/Vishali_Umaiyalan/wiki
+| https://github.com/bcb420-2024/Vishali_Umaiyalan
 |}
 
 
