@@ -99,6 +99,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Gen Li
 | https://github.com/bcb420-2024/Gen_Li/wiki
 | https://github.com/bcb420-2024/Gen_Li
+|-
+| Dhanya Jagannathan 
+| https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki
+| https://github.com/bcb420-2024/Dhanya_Jagannathan
 |}
 
 
