@@ -95,6 +95,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | James Shi
 | https://github.com/bcb420-2024/James_Shi/wiki
 | https://github.com/bcb420-2024/James_Shi
+|-
+| Gen Li
+| https://github.com/bcb420-2024/Gen_Li/wiki
+| https://github.com/bcb420-2024/Gen_Li
 |}
 
 
