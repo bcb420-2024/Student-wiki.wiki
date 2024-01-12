@@ -107,6 +107,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dhanya Jagannathan 
 | https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki
 | https://github.com/bcb420-2024/Dhanya_Jagannathan
+|-
+| Nayeon Hyun
+| https://github.com/bcb420-2024/Nayeon_Hyun/wiki
+| https://github.com/bcb420-2024/Nayeon_Hyun
 |}
 
 
