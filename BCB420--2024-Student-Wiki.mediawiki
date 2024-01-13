@@ -123,6 +123,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | Sara Bjelobrk
 | https://github.com/bcb420-2024/Sara_Bjelobrk/wiki
 | https://github.com/bcb420-2024/Sara_Bjelobrk
+|-
+| Hyunwoo Kwon
+| https://github.com/bcb420-2024/Hyunwoo_Kwon/wiki
+| https://github.com/bcb420-2024/Hyunwoo_Kwon
 |}
 
 
