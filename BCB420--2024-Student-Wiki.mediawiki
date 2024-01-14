@@ -127,6 +127,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Hyunwoo Kwon
 | https://github.com/bcb420-2024/Hyunwoo_Kwon/wiki
 | https://github.com/bcb420-2024/Hyunwoo_Kwon
+|-
+| Gerd Bizi
+| https://github.com/bcb420-2024/Gerd_Bizi/wiki
+| https://github.com/bcb420-2024/Gerd_Bizi
+|-
 |}
 
 
