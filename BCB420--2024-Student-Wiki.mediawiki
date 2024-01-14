@@ -136,7 +136,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | https://github.com/bcb420-2024/Koh_Windsor/wiki
 | https://github.com/bcb420-2024/Koh_Windsor
 |-
-|}
+|Matea Maurice
+|https://github.com/bcb420-2024/Matea_Maurice/wiki
+|https://github.com/bcb420-2024/Matea_Maurice
+|-}
 
 
 == Assignment #1 - Sign up page ==
