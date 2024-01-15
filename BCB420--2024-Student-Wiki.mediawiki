@@ -139,6 +139,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |Matea Maurice
 |https://github.com/bcb420-2024/Matea_Maurice/wiki
 |https://github.com/bcb420-2024/Matea_Maurice
+|-
+|Maheen Riaz
+|https://github.com/bcb420-2024/Maheen_Riaz/wiki
+|https://github.com/bcb420-2024/Maheen_Riaz
 |-}
 
 
