@@ -143,6 +143,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |Maheen Riaz
 |https://github.com/bcb420-2024/Maheen_Riaz/wiki
 |https://github.com/bcb420-2024/Maheen_Riaz
+|-
+|Ishmal Amir
+|https://github.com/bcb420-2024/Ishmal_Amir/wiki
+|https://github.com/bcb420-2024/Ishmal_Amir
 |-}
 
 
