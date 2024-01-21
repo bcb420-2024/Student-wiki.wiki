@@ -160,8 +160,8 @@ This repository wiki will be the main location for wiki updates by students in t
 !width="13%"| Link to Report 
 |-
 | Example Student
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072 GSE70072]
-| Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer
-| a little old and some issues with the data as this paper has been [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7192922/ retracted]  
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240829 GSE240829]
+| RNAseq of primary and recurrent ovarian cancer tumors with and without BRCA1/2 mutations
+|    
 |
 |}
