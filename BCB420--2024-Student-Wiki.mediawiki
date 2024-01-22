@@ -147,6 +147,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |Ishmal Amir
 |https://github.com/bcb420-2024/Ishmal_Amir/wiki
 |https://github.com/bcb420-2024/Ishmal_Amir
+|-
+| Shivam Bhatt
+| https://github.com/bcb420-2024/Shivam_Bhatt/wiki
+| https://github.com/bcb420-2024/Shivam_Bhatt
 |-}
 
 
