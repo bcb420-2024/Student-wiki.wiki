@@ -170,7 +170,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Li Soh
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225391]
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225391 GSE225391]
 | Immunoproteasome function maintains oncogenic gene expression in KMT2a-rearranged leukemia
 |
 |
