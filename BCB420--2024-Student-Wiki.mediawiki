@@ -176,4 +176,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Transcriptomic profileing of iPSC-derived engineered cardiac tissue in which cMyBP-C have been ablated in the heterozygous and homozygous states on an isogenic background
 | ✓ Looks good.
 |
+|-
+| Dien Nguyen
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144474 GSE144474]
+| Contribution of brain pericytes in blood-brain barrier formation and maintenance: A transcriptomic study of cocultured human endothelial cells derived from hematopoietic stem cells
+|
+|
+|-
 |}
