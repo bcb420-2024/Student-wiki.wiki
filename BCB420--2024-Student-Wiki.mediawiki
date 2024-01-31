@@ -187,7 +187,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Tiana Lee
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE232633 GSE232633]
 | Identification of early gene expression profiles governing long-lasting antibody responses to the Ebola vaccine Ad26.ZEBOV/MVA-BN-Filo
-| This data set contains a lot of samples.  Also, check that the columns names in the data required are interpretable.  I couldn't see a way to map them.  (but I might be missing something)   
+| This data set contains a lot of samples.  Also, check that the columns names in the data supplied are interpretable.  I couldn't see a way to map them.  (but I might be missing something)   
 |
 |-
 |-
