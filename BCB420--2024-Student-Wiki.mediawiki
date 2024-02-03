@@ -197,4 +197,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | This data set contains a lot of samples.  Also, check that the columns names in the data supplied are interpretable.  I couldn't see a way to map them.  (but I might be missing something) - in the description they also make mention to single cell data.  Not sure if that data is also contained here.   
 |
 |-
+| Kevin Zhu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206102 GSE206102]
+| Neuronal γ-secretase regulates lipid metabolism, linking cholesterol to synaptic dysfunction in Alzheimer's disease
+| 
+|
+|-
 |}
