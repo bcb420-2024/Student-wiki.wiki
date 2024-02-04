@@ -217,5 +217,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81345 GSE81345]
 | Sensing self and nonself circular RNAs
 |-
--
+|-
+| Kobi Schmalenberg
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]
+| Depressive patient-derived GABA interneurons reveal abnormal neural activity associated with HTR2C
+|
+|
+|-
 |}
