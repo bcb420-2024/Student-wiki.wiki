@@ -200,6 +200,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kevin Zhu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206102 GSE206102]
 | Neuronal γ-secretase regulates lipid metabolism, linking cholesterol to synaptic dysfunction in Alzheimer's disease
+|
+|
 |-
 -
 | Anna L.
@@ -211,16 +213,26 @@ This repository wiki will be the main location for wiki updates by students in t
 | Krutika Joshi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211499 GSE211499]
 | A study focused on exploring acute myeloid leukemia (AML) stem cell properties and genetic regulation through genomic and functional analyses
+|
+|
 |-
 -
 | Aiden Hiller
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81345 GSE81345]
 | Sensing self and nonself circular RNAs
+|
+|
 |-
 |-
 | Kobi Schmalenberg
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]
 | Depressive patient-derived GABA interneurons reveal abnormal neural activity associated with HTR2C
+|
+|
+|-
+| Gavin Pu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235094 GSE235094]
+| Human monocytes exposed to SARS-CoV-2 display features of trained immunity producing high levels of CXCL10 upon restimulation
 |
 |
 |-
