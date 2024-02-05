@@ -258,4 +258,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Transcriptomic profiling of KMT2A-rearranged infant acute lymphoblastic leukemia (ALL) cells after treatment witith azacitidine and decitabine
 |
 |-
+|Maheen Riaz
+|[https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE117221 GSE117221]
+|Gender-specific transcriptional profiles identified in β-thalassemia patients
+|
 |}
