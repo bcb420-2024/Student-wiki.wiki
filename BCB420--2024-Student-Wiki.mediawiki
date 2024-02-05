@@ -227,7 +227,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Kobi Schmalenberg
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208438 GSE208438]
 | Depressive patient-derived GABA interneurons reveal abnormal neural activity associated with HTR2C
-|
+| ✓ Looks good, make sure you only use the Bulk RNASeq.  This dataset also contains scRNASeq
 |
 |-
 | Gavin Pu
