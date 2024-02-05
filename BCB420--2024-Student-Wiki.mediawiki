@@ -264,7 +264,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Isabel Li
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249471]
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249471 GSE249471]
 |Carboxypeptidase M modulates BMSCs osteogenesis-adipogenesis via the MAPK/ERK pathway: An integrated single-cell and bulk transcriptomic study
 |
 |}
