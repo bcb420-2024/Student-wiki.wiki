@@ -220,7 +220,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Aiden Hiller
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81345 GSE81345]
 | Sensing self and nonself circular RNAs
-|
+| not enough samples - only 2 in each condition
 |
 |-
 |-
