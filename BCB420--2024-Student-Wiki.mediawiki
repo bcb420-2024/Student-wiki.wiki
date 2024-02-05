@@ -210,12 +210,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |  ✓ Looks good
 |
 |-
-| Krutika Joshi
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211499 GSE211499]
-| A study focused on exploring acute myeloid leukemia (AML) stem cell properties and genetic regulation through genomic and functional analyses
-| only RAW data (no count data), not enough samples.
-|
-|-
 -
 | Aiden Hiller
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81345 GSE81345]
@@ -257,6 +251,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dhanya Jagannathan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202224 GSE202224]
 | Influence of immunosuppressive drugs on NK cells in therapeutic drug exposure in liver transplantation
+|
+|-
+| Krutika Joshi
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212591 GSE212591]
+| Transcriptomic profiling of KMT2A-rearranged infant acute lymphoblastic leukemia (ALL) cells after treatment witith azacitidine and decitabine
 |
 |-
 |}
