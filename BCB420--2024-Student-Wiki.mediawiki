@@ -207,7 +207,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Anna L.
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205647 GSE205647]
 | Transcriptional profiling of organoid glomeruli isolated from human kidney organoids modelling congenital nephrotic syndrome
-| 
+|  ✓ Looks good
 |
 |-
 | Krutika Joshi
