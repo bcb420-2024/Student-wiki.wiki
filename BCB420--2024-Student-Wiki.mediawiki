@@ -254,4 +254,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | record not associated with a publicaiton, no counts data
 |
 |-
+| Dhanya Jagannathan
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225515 GSE225515]
+| METTL1/WDR4-mediated tRNA m7G modification and mRNA translation control promotes oncogenesis and doxorubicin resistance in osteosarcoma
+|
+|-
 |}
