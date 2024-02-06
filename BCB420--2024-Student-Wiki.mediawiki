@@ -272,4 +272,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
 |Polyomic analyses of dopaminergic neurons isolated from human substantia nigra in Parkinson’s disease: An exploratory study.
 |
+|-
+|Vishali Umaiyalan
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126712 GSE126712]
+|Comparative and integrated functional genomics analysis of Klinefelter and Turner syndromes reveals network-wide effects of the sex chromosome dosage changes
+|
 |}
