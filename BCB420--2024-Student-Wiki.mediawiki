@@ -338,4 +338,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |Next Generation Sequencing facilitates to identify the differential expression genes of liver tissue from with liver injury(AST>40) or without liver injury(AST<40) from HBV-infected patients.
 | ✓ Looks good 
 |
+|-
+|Mogtaba Alim
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213102 GSE213102]
+|Molecular mechanisms associated with cis-platin intrinsic resistance in early drug-tolerant persister cells of lung adenocarcinoma cell lines
+| 
+|
 |}
