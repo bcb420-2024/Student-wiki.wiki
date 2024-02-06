@@ -269,7 +269,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Jiahao Gu
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755]
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
 |Polyomic analyses of dopaminergic neurons isolated from human substantia nigra in Parkinson’s disease: An exploratory study.
 |
 |}
