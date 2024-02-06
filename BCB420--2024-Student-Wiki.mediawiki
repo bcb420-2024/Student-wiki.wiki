@@ -314,4 +314,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |RNA-seq analysis of trans-differentiated ARPE-19 cells transduced by AAV9-AIPL1 vectors
 |✓ Looks good 
 |
+|-
+|Harrison Deng
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196549 GSE196549]
+|Cytolytic CD8+ T cells infiltrate germinal centers to limit ongoing HIV replication in spontaneous controller lymph nodes
+|
+|
 |}
