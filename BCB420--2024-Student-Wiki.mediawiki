@@ -287,8 +287,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203375 GSE203375]
 |Transcriptional profiling of human cardiomyocytes and endothelial cells derived from NOTCH1 knockout induced pluripotent stem cells (iPSCs)
 |
-|
+|-
 |James Shi
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242947]
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242947 GSE242947]
 |Dectin-1 ligands produce distinct training phenotypes in human monocytes through differential activation of signaling networks
-|-}
+|
+|}
