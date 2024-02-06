@@ -250,8 +250,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | Dhanya Jagannathan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221253 GSE221253]
-| Response to tumor- infiltrating lymphocyte adoptive therapy is associated with preexisting CD8+T- myeloid cell networks in melanoma (bulk 
-| RNAseq)
+| Response to tumor- infiltrating lymphocyte adoptive therapy is associated with preexisting CD8+T- myeloid cell networks in melanoma [bulk 
+| RNAseq]
 |
 |-
 | Krutika Joshi
