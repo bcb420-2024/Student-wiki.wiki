@@ -300,7 +300,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |James Shi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237539 GSE237539 (UPDATED)]
 | NEW DATASET: Transcriptome study of MX1 overexpression on down syndrome derived aminocytes(DSACs)
-| ✓ Looks good but if you are interested in comparing on the time level there are only 2 replicates per time point.  If you are comparing on the treatment level then there are enough samples. 
+|
 |
 |-
 |Isaiah Hazelwood
