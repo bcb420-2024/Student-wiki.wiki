@@ -258,11 +258,11 @@ This repository wiki will be the main location for wiki updates by students in t
 | Krutika Joshi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212591 GSE212591]
 | Transcriptomic profiling of KMT2A-rearranged infant acute lymphoblastic leukemia (ALL) cells after treatment witith azacitidine and decitabine
-|
+| ✓ Looks good
 |
 |-
 |Maheen Riaz
-|[https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE117221 GSE117221]
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117221 GSE117221]
 |Gender-specific transcriptional profiles identified in β-thalassemia patients
 |
 |
@@ -270,7 +270,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Isabel Li
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249471 GSE249471]
 |Carboxypeptidase M modulates BMSCs osteogenesis-adipogenesis via the MAPK/ERK pathway: An integrated single-cell and bulk transcriptomic study
-|
+| ✓ Looks good but there is no publication associated with this GEO record.  Is there an unpublished paper linked to it?
 |
 |-
 |Jiahao Gu
