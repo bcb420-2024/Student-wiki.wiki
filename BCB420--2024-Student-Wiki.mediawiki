@@ -312,6 +312,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |Ishmal Amir
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252276 GSE252276]
 |RNA-seq analysis of trans-differentiated ARPE-19 cells transduced by AAV9-AIPL1 vectors
-|
+|✓ Looks good 
 |
 |}
