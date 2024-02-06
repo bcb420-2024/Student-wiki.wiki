@@ -252,50 +252,60 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221253 GSE221253]
 | Response to tumor- infiltrating lymphocyte adoptive therapy is associated with preexisting CD8+T- myeloid cell networks in melanoma [bulk 
 | RNAseq]
+| ✓ Looks good
 |
 |-
 | Krutika Joshi
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE212591 GSE212591]
 | Transcriptomic profiling of KMT2A-rearranged infant acute lymphoblastic leukemia (ALL) cells after treatment witith azacitidine and decitabine
 |
+|
 |-
 |Maheen Riaz
 |[https://www-ncbi-nlm-nih-gov.myaccess.library.utoronto.ca/geo/query/acc.cgi?acc=GSE117221 GSE117221]
 |Gender-specific transcriptional profiles identified in β-thalassemia patients
+|
 |
 |-
 |Isabel Li
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE249471 GSE249471]
 |Carboxypeptidase M modulates BMSCs osteogenesis-adipogenesis via the MAPK/ERK pathway: An integrated single-cell and bulk transcriptomic study
 |
+|
 |-
 |Jiahao Gu
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
 |Polyomic analyses of dopaminergic neurons isolated from human substantia nigra in Parkinson’s disease: An exploratory study.
+|
 |
 |-
 |Vishali Umaiyalan
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126712 GSE126712]
 |Comparative and integrated functional genomics analysis of Klinefelter and Turner syndromes reveals network-wide effects of the sex chromosome dosage changes
 |
+|
 |-
 |Ashenafee Mandefro
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
 |Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
+|
 |
 |-
 |Gerd Bizi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203375 GSE203375]
 |Transcriptional profiling of human cardiomyocytes and endothelial cells derived from NOTCH1 knockout induced pluripotent stem cells (iPSCs)
 |
+|
 |-
 |James Shi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242947 GSE242947]
 |Dectin-1 ligands produce distinct training phenotypes in human monocytes through differential activation of signaling networks
 |
+|
 |-
 |Isaiah Hazelwood
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235595 GSE235595]
 |Structure-guided design of a selective inhibitor of the methyltransferase KMT9 with cellular activity
+|
 |
 |}
