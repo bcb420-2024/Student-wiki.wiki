@@ -270,7 +270,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Isabel Li
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247993 GSE247993] (updated)
 |Monocyte gene expression in adult-onset Still's disease
-|
+| ✓ Looks good 
 |
 |-
 |Jiahao Gu
@@ -300,7 +300,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |James Shi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237539 GSE237539 (UPDATED)]
 | NEW DATASET: Transcriptome study of MX1 overexpression on down syndrome derived aminocytes(DSACs)
-|
+| ✓ Looks good 
 |
 |-
 |Isaiah Hazelwood
@@ -318,7 +318,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Harrison Deng
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196549 GSE196549]
 |Cytolytic CD8+ T cells infiltrate germinal centers to limit ongoing HIV replication in spontaneous controller lymph nodes
-|
+| ✓ Looks good 
 |
 |-
 |Michelle Lin
