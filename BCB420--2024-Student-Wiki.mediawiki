@@ -268,7 +268,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Isabel Li
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247993 GSE247993]
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247993 GSE247993] (updated)
 |Monocyte gene expression in adult-onset Still's disease
 |
 |
