@@ -284,7 +284,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Gerd Bizi
-|[GSE203375]{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi}
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203375 GSE203375]
 |Transcriptional profiling of human cardiomyocytes and endothelial cells derived from NOTCH1 knockout induced pluripotent stem cells (iPSCs)
 |
 |}
