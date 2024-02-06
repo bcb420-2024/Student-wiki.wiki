@@ -192,9 +192,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |-
 | Nayeon Hyun
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235508 GSE235508]
-| Single-cell resolution of longitudinal blood transcriptome profiles in rheumatoid arthritis, systemic lupus erythematosus and healthy control pregnancies
-| This data set contains a lot of samples.  Also, check that the columns names in the data supplied are interpretable.  I couldn't see a way to map them.  (but I might be missing something) - in the description they also make mention to single cell data.  Not sure if that data is also contained here.   
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196900 GSE196900]
+| NEW DATASET: RNA-seq profiles between human parental and 5-FU drug resistant HCT116 and SW480 colorectal cancer cell lines
+|    
 |
 |-
 | Kevin Zhu
