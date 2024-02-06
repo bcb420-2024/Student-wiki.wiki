@@ -300,12 +300,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |James Shi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242947 GSE242947]
 |Dectin-1 ligands produce distinct training phenotypes in human monocytes through differential activation of signaling networks
-|
+| ✓ Looks good but if you are interested in comparing on the time level there are only 2 replicates per time point.  If you are comparing on the treatment level then there are enough samples. 
 |
 |-
 |Isaiah Hazelwood
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235595 GSE235595]
 |Structure-guided design of a selective inhibitor of the methyltransferase KMT9 with cellular activity
-|
+| ✓ Looks good 
 |
 |}
