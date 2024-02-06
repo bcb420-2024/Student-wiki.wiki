@@ -282,5 +282,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
 |Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
 |
-|
+|-
+|Gerd Bizi
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi]
+|Transcriptional profiling of human cardiomyocytes and endothelial cells derived from NOTCH1 knockout induced pluripotent stem cells (iPSCs)
 |}
