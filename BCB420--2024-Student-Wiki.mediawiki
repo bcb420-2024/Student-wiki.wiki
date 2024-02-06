@@ -330,6 +330,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |Yunyi Cheng
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207533 GSE207533]
 |Reduced synaptic activity and dysregulated extracellular matrix pathways in midbrain neurons from Parkinson’s disease patient
-|
+| each neuron only has two replicates.  From the record I can't see what the variable is that you would compare.  If it is the specific neurons then there aren't enough replicates per condition but if it is something that I can't see (encoded on the sample level) then this dataset should be fine. 
 |
 |}
