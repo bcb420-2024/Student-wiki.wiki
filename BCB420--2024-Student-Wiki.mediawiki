@@ -243,9 +243,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Ahmed Moselhi
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134216 GSE134216]
-| Cell-to-Cell Adhesion and Neurogenesis in Human Cortical Development: A Study Comparing 2D Monolayers with 3D Organoid Cultures
-| record not associated with a publicaiton, no counts data
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189981 GSE189981]
+| Enhanced cortical neural stem cell identity through short SMAD/WNT inhibition in human cerebral organoids facilitates emergence of outer radial glial cells.
+| 
 |
 |-
 | Dhanya Jagannathan
