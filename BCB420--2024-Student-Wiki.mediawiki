@@ -308,7 +308,6 @@ This repository wiki will be the main location for wiki updates by students in t
 |Structure-guided design of a selective inhibitor of the methyltransferase KMT9 with cellular activity
 | ✓ Looks good 
 |
-|
 |-
 |Ishmal Amir
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252276 GSE252276]
