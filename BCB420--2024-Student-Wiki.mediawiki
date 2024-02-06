@@ -264,7 +264,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Maheen Riaz
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117221 GSE117221]
 |Gender-specific transcriptional profiles identified in β-thalassemia patients
-|
+| ✓ Looks good 
 |
 |-
 |Isabel Li
@@ -276,25 +276,25 @@ This repository wiki will be the main location for wiki updates by students in t
 |Jiahao Gu
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE169755 GSE169755]
 |Polyomic analyses of dopaminergic neurons isolated from human substantia nigra in Parkinson’s disease: An exploratory study.
-|
+| ✓ Looks good 
 |
 |-
 |Vishali Umaiyalan
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126712 GSE126712]
 |Comparative and integrated functional genomics analysis of Klinefelter and Turner syndromes reveals network-wide effects of the sex chromosome dosage changes
-|
+| ✓ Looks good 
 |
 |-
 |Ashenafee Mandefro
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
 |Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
-|
+| ✓ Looks good 
 |
 |-
 |Gerd Bizi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203375 GSE203375]
 |Transcriptional profiling of human cardiomyocytes and endothelial cells derived from NOTCH1 knockout induced pluripotent stem cells (iPSCs)
-|
+| ✓ Looks good 
 |
 |-
 |James Shi
