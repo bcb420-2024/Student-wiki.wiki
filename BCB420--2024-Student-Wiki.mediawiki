@@ -192,9 +192,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |-
 | Nayeon Hyun
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE196900 GSE196900]
-| NEW DATASET: RNA-seq profiles between human parental and 5-FU drug resistant HCT116 and SW480 colorectal cancer cell lines
-| only 2 samples per experimental condition.  Needs to be minimum 3
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE236917 GSE236917]
+| NEW DATASET: Loss of MC1R signaling implicates TBX3 in pheomelanogenesis and melanoma predisposition [bulkRNA-seq]
+| 
 |
 |-
 | Kevin Zhu
