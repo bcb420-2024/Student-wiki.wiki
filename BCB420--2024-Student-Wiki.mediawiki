@@ -277,4 +277,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126712 GSE126712]
 |Comparative and integrated functional genomics analysis of Klinefelter and Turner syndromes reveals network-wide effects of the sex chromosome dosage changes
 |
+|-
+|Ashenafee Mandefro
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
+|Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
+|
+|
 |}
