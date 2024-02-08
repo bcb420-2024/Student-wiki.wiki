@@ -194,7 +194,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Nayeon Hyun
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193414 GSE193414]
 | NEW DATASET: Human germline biallelic complete NFAT1 deficiency causes the triad of joint contractures, osteochondromas, and susceptibility to B cell malignancy [Bulk]
-| 
+| ✓ Looks good 
 |
 |-
 | Kevin Zhu
@@ -342,11 +342,12 @@ This repository wiki will be the main location for wiki updates by students in t
 |Mogtaba Alim
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE213102 GSE213102]
 |Molecular mechanisms associated with cis-platin intrinsic resistance in early drug-tolerant persister cells of lung adenocarcinoma cell lines
-| 
+| ✓ Looks good 
+|
 |-
 |Shivam Bhatt
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205213 GSE205213]
 |RNA-sequencing of brain mural cells differentiated from human pluripotent stem cell-derived neural crest via Notch3 activation
-|
+| ✓ Looks good 
 |
 |}
