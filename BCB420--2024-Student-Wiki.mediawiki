@@ -350,4 +350,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |RNA-sequencing of brain mural cells differentiated from human pluripotent stem cell-derived neural crest via Notch3 activation
 | ✓ Looks good 
 |
+|-
+|Koh Windsor
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE228090 GSE228090]
+|Kinome profiling identifies MARK3 and STK10 as potential therapeutic targets in uveal melanoma
+
 |}
