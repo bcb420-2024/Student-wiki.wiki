@@ -228,7 +228,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235094 GSE235094]
 | Human monocytes exposed to SARS-CoV-2 display features of trained immunity producing high levels of CXCL10 upon restimulation
 | ✓ Looks good 
-|
+| https://github.com/bcb420-2024/Gavin_Pu/blob/main/A1_Gavin_Pu.nb.html
 |-
 | Sara Bjelobrk
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233622 GSE233622]
