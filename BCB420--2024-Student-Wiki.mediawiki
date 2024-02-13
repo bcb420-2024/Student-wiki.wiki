@@ -169,7 +169,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225356 GSE22536]
 | Immunoproteasome function maintains oncogenic gene expression in KMT2a-rearranged leukemia (Updated)
 | ✓ Looks good.
-|
+| [https://github.com/bcb420-2024/Li_Soh/blob/main/asgmt1.html Assignment1.html]
 |-
 | Mikael Gouwtama
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224129 GSE224129]
