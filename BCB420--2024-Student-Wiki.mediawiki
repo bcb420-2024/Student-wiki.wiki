@@ -195,7 +195,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193414 GSE193414]
 | NEW DATASET: Human germline biallelic complete NFAT1 deficiency causes the triad of joint contractures, osteochondromas, and susceptibility to B cell malignancy [Bulk]
 | ✓ Looks good 
-|
+| https://github.com/bcb420-2024/Nayeon_Hyun/blob/main/A1_NayeonHyun.html
 |-
 | Kevin Zhu
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206102 GSE206102]
