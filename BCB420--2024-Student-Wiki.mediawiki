@@ -357,3 +357,17 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |https://github.com/bcb420-2024/Koh_Windsor/blob/main/A1_KohWindsor.html
 |}
+
+== Homework Assignment - Due Feb 27, 2024 ==
+
+See quercus for details.
+
+== Annotation Resources ==
+
+{|
+!width="50%"| Annotation Resource
+!width="50%"| Student
+|-
+| [https://github.com/bcb420-2021/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
+| Example Student
+|}
