@@ -289,7 +289,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168797 GSE168797]
 |Cannabidiol Inhibits SARS-CoV-2 Replication through Induction of the Host ER Stress and Innate Immune Responses
 | ✓ Looks good 
-|
+|https://github.com/bcb420-2024/Ashenafee_Mandefro/blob/main/Assignment%201/A1_Notebook.html
 |-
 |Gerd Bizi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203375 GSE203375]
