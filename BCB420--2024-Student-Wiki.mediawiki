@@ -307,7 +307,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235595 GSE235595]
 |Structure-guided design of a selective inhibitor of the methyltransferase KMT9 with cellular activity
 | ✓ Looks good 
-|
+|https://github.com/bcb420-2024/Isaiah_Hazelwood/blob/main/A1_IsaiahHazelwood.nb.html
 |-
 |Ishmal Amir
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE252276 GSE252276]
