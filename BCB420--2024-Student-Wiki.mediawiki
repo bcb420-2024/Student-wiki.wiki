@@ -265,6 +265,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117221 GSE117221]
 |Gender-specific transcriptional profiles identified in β-thalassemia patients
 | ✓ Looks good 
+| https://github.com/bcb420-2024/Maheen_Riaz/blob/main/A1_MaheenRiaz.html
 |
 |-
 |Isabel Li
