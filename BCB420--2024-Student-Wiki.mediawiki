@@ -357,7 +357,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |Kinome profiling identifies MARK3 and STK10 as potential therapeutic targets in uveal melanoma
 |
 |https://github.com/bcb420-2024/Koh_Windsor/blob/main/A1_KohWindsor.html
-
+|-
 |Gen Li
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199089 GSE199089]
 |Gene expression analysis of H1299 cells in response to the presence or absence of glutamine or glucose
