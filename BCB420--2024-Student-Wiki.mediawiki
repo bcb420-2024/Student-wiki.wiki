@@ -329,10 +329,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 |Yunyi Cheng
-|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE243639 GSE243639(updated)]
-|Unravelling cell type specific response to Parkinson’s Disease at single cell resolution
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168496 GSE168496(updated)]
+|Transcriptomics analysis of post-mortem substantia nigra samples from Parkinson’s disease patients and controls.
 | 
-|
+|https://github.com/bcb420-2024/Yunyi_Cheng/blob/main/a1YunyiCheng.html
 |-
 |Mouaid Alim
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208637 GSE208637]
