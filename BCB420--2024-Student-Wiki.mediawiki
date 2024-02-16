@@ -325,8 +325,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |Michelle Lin
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE160230 GSE160230(UPDATED)]
 |[https://www.cell.com/cell-reports/fulltext/S2211-1247(21)01393-0?_returnURL=https%3A%2F%2Flinkinghub.elsevier.com%2Fretrieve%2Fpii%2FS2211124721013930%3Fshowall%3Dtrue An airway organoid-based screen identifies a role for the HIF1α-glycolysis axis in SARS-CoV-2 infection]
-| Unclear if there is counts data associated with this dataset.  It looks like they are attaching only the scored differential genes. 
-|
+| 
+|https://github.com/bcb420-2024/Michelle_Lin/blob/main/Assignment1_ML_BCB420.nb.html
 |-
 |Yunyi Cheng
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE168496 GSE168496(updated)]
