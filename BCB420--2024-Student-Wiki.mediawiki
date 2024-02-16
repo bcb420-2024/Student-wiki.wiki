@@ -362,6 +362,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199089 GSE199089]
 |Gene expression analysis of H1299 cells in response to the presence or absence of glutamine or glucose
 |
+|https://github.com/bcb420-2024/Gen_Li/blob/main/A1_Data_selection_and_initial_Processing/A1_Gen_Li.html
 |
 |}
 
