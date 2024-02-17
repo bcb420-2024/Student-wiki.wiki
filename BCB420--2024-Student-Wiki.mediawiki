@@ -246,7 +246,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE189981 GSE189981]
 | Enhanced cortical neural stem cell identity through short SMAD/WNT inhibition in human cerebral organoids facilitates emergence of outer radial glial cells.
 | ✓ Looks good but mixture of scRNASeq and bulk RNASeq so make sure to use the bulk and not the sc.
-|
+|[https://github.com/A-mos1/Ahmed_Moselhi/blob/main/Assignment_1/A1_AhmedMoselhi.html Assignment_1.html]
 |-
 | Dhanya Jagannathan
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221253 GSE221253]
