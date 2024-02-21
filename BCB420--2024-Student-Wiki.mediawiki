@@ -296,7 +296,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203375 GSE203375]
 |Transcriptional profiling of human cardiomyocytes and endothelial cells derived from NOTCH1 knockout induced pluripotent stem cells (iPSCs)
 | ✓ Looks good 
-|
+|https://github.com/bcb420-2024/Gerd_Bizi/blob/main/a1/a1_updated.html
 |-
 |James Shi
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE237539 GSE237539 (UPDATED)]
