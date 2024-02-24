@@ -235,7 +235,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE233622 GSE233622]
 | Pre-determined diversity in resistant fates emerges from homogenous cells after anti-cancer drug treatment
 | ✓ Looks good 
-|
+|(assignment link)[file:///Users/sara_bjelobrk/Desktop/BCB420/Assignment_1/assignment_l.html]
 |-
 | Wenzhu Ye
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75168 GSE75168]
