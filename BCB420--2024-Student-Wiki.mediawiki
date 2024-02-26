@@ -418,4 +418,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2024/Krutika_Joshi/wiki/Annotation-sources%E2%80%90Ensembl Ensembl]
 | Krutika Joshi
+|-
+| [https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Annotation-Sources Pathway Commons]
+| Isaiah Hazelwood
 |}
