@@ -412,4 +412,7 @@ See quercus for details.
 |-
 | [https://www.ncbi.nlm.nih.gov/snp/ dbSNP]
 | Jiahao Gu
+|-
+| [https://thebiogrid.org/ BioGRID]
+| Dhanya Jagannathan
 |}
