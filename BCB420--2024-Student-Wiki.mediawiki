@@ -413,6 +413,6 @@ See quercus for details.
 | [https://www.ncbi.nlm.nih.gov/snp/ dbSNP]
 | Jiahao Gu
 |-
-| [https://thebiogrid.org/ BioGRID]
+| [https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-12:-Homework-Assignment%E2%80%90-Annotation-Sources BioGRID]
 | Dhanya Jagannathan
 |}
