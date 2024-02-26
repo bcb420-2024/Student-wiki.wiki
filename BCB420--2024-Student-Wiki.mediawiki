@@ -416,6 +416,6 @@ See quercus for details.
 | [https://github.com/bcb420-2024/Dhanya_Jagannathan/wiki/Entry-12:-Homework-Assignment%E2%80%90-Annotation-Sources BioGRID]
 | Dhanya Jagannathan
 |-
-| [https://github.com/bcb420-2024/Krutika_Joshi/wiki/Annotation-sources%E2%80%90Ensembl]
+| [https://github.com/bcb420-2024/Krutika_Joshi/wiki/Annotation-sources%E2%80%90Ensembl Ensembl]
 | Krutika Joshi
 |}
