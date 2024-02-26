@@ -410,6 +410,6 @@ See quercus for details.
 | [https://ccsm.uth.edu/FusionGDB/index.html FusionGDB]
 | Gavin Pu
 |-
-| [https://www.proteinatlas.org/ Human Protein Atlas]
+| 
 | Jiahao Gu
 |}
