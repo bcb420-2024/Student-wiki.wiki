@@ -428,6 +428,6 @@ See quercus for details.
 | [https://github.com/bcb420-2024/Kobi_Schmalenberg/wiki/Chapter-8:-Annotation-Sources InterPro]
 | Kobi Schmalenberg
 |-
-| [http://www.grndb.com/ GRNdb]
+| [https://www.ncbi.nlm.nih.gov/clinvar/ ClinVar]
 | Vishali Umaiyalan
 |}
