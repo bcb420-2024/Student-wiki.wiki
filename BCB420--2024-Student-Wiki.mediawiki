@@ -421,4 +421,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Annotation-Sources Pathway Commons]
 | Isaiah Hazelwood
+|-
+| [https://github.com/bcb420-2024/Maheen_Riaz/wiki/Homework-assignment-%E2%80%90-Annotation-sources DisGeNET]
+| Maheen Riaz 
 |}
