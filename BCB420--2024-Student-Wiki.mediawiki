@@ -436,7 +436,6 @@ See quercus for details.
 |- 
 | [https://www.ncbi.nlm.nih.gov/gene NCBI Gene]
 | Michelle Lin
-|
 |- 
 | [https://www.intogen.org/ IntOGen]
 | Harrison Deng
