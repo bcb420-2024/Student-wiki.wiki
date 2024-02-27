@@ -424,7 +424,7 @@ See quercus for details.
 |-
 | [https://github.com/bcb420-2024/Maheen_Riaz/wiki/Homework-assignment-%E2%80%90-Annotation-sources DisGeNET]
 | Maheen Riaz 
-| -
+|-
 | [https://github.com/bcb420-2024/Kobi_Schmalenberg/wiki/Chapter-8:-Annotation-Sources InterPro]
 | Kobi Schmalenberg
 |}
