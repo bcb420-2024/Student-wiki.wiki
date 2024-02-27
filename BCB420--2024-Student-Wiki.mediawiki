@@ -434,6 +434,6 @@ See quercus for details.
 | [https://github.com/bcb420-2024/Aiden_Hiller/wiki/Functional-Annotation-Dataset-Homework CTD]
 | Aiden Hiller
 |- 
-| [https://www.ebi.ac.uk/gwas/ GWAS Catalog]
+| [https://www.ncbi.nlm.nih.gov/gene NCBI Gene]
 | Michelle Lin
 |}
