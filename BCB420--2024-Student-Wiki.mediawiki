@@ -434,6 +434,6 @@ See quercus for details.
 | [https://github.com/bcb420-2024/Aiden_Hiller/wiki/Functional-Annotation-Dataset-Homework CTD]
 | Aiden Hiller
 |- 
-| [https://genome.ucsc.edu/cgi-bin/hgGateway]
+| [https://genome.ucsc.edu/cgi-bin/hgGateway UCSC Genome Browser]
 | Michelle Lin
 |}
