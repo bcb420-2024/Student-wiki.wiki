@@ -442,4 +442,7 @@ See quercus for details.
 |- 
 | [https://www.rcsb.org/ PDB]
 | Isabel Li
+|- 
+| [https://annovar.openbioinformatics.org/en/latest/ ANNOVAR]
+| Tiana Lee
 |}
