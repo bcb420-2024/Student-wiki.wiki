@@ -440,6 +440,6 @@ See quercus for details.
 | [https://www.intogen.org/ IntOGen]
 | Harrison Deng
 |- 
-| [https://www.uniprot.org/ Uniprot]
+| [https://www.rcsb.org/ PDB]
 | Isabel Li
 |}
