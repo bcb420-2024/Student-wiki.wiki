@@ -445,4 +445,8 @@ See quercus for details.
 |- 
 | [https://annovar.openbioinformatics.org/en/latest/ ANNOVAR]
 | Tiana Lee
+|-
+| [https://github.com/bcb420-2024/Wenzhu_Ye/wiki/Annotation-sources GTEx ]
+| Wenzhu Ye
+|-
 |}
