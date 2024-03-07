@@ -452,7 +452,7 @@ See quercus for details.
 | [https://www.ebi.ac.uk/gwas/home GWAS Catalog]
 | Mogtaba Alim
 |-
-| [https://www.gsea-msigdb.org/gsea/msigdb/human/genesets.jsp?collection=H MsigDB]
+| [https://www.gsea-msigdb.org/gsea/msigdb/human/genesets.jsp?collection=H MSigDB]
 | Gen Li
 |-
 |}
