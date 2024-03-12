@@ -304,6 +304,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | NEW DATASET: Transcriptome study of MX1 overexpression on down syndrome derived aminocytes(DSACs)
 | ✓ Looks good 
 |https://github.com/bcb420-2024/James_Shi/blob/main/a1_james_shi.html
+|https://github.com/bcb420-2024/James_Shi/blob/main/a2_james_shi.html
 |-
 |Isaiah Hazelwood
 |[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235595 GSE235595]
