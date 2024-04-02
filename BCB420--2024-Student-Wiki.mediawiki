@@ -202,7 +202,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE206102 GSE206102]
 | Neuronal γ-secretase regulates lipid metabolism, linking cholesterol to synaptic dysfunction in Alzheimer's disease
 | might not contain counts data.  file names .RAW but comment says tar of tsv file?
-| https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A1/A1_KevinZhu.html
+| https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A1_KevinZhu.html
 |-
 -
 | Anna L.
