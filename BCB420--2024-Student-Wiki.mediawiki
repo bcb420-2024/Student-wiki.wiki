@@ -400,7 +400,7 @@ See quercus for details.
 | [https://cancer.sanger.ac.uk/cosmic COSMIC]
 | James Shi
 |-
-| [https://www.genecards.org/ (GeneCards)]
+| [https://github.com/bcb420-2024/Mikael_Gouwtama/wiki/GeneCards-Annotation-Resource GeneCards]
 | Mikael Gouwtama
 |-
 | [https://www.humanmine.org/humanmine HumanMine]
