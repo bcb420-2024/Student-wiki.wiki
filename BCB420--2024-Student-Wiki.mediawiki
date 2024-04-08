@@ -465,4 +465,7 @@ See quercus for details.
 |-
 | [https://www.wikipathways.org/ WikiPathways]
 | Ahmed Moselhi
+|-
+| [https://github.com/bcb420-2024/Ishmal_Amir/wiki/Annotation-Source:-Human-Phenotype-Ontology-(HPO)]
+| Ishmal Amir
 |}
